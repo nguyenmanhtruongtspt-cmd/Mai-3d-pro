@@ -1,0 +1,10 @@
+{
+  "name": "Tính Sắt & Bản Vẽ Mái 3D",
+  "short_name": "Mái 3D Pro",
+  "description": "Ứng dụng 3D tính số cây sắt, hàn nối, cán tôn, mái ngói và xuất bản vẽ thi công cho cửa hàng tôn sắt kim khí.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a"
+}

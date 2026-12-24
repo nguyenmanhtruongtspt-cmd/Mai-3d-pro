@@ -1,0 +1,63 @@
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.tabular-nums { font-variant-numeric: tabular-nums; }
+
+#viewport-wrap { touch-action: none; }
+#viewport-wrap canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  cursor: grab;
+}
+#viewport-wrap canvas:active { cursor: grabbing; }
+
+.panel-scroll::-webkit-scrollbar { width: 7px; height: 7px; }
+.panel-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
+.panel-scroll::-webkit-scrollbar-track { background: transparent; }
+
+input[type="range"] {
+  accent-color: #0284c7;
+  height: 28px;
+}
+
+/* Nút bấm to hơn cho màn cảm ứng 15.6 inch Xprinter XP-15T & máy tính bảng */
+.touch-btn {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toast {
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.fullscreen-3d aside { display: none !important; }
+.fullscreen-3d #viewer-section {
+  height: calc(100vh - 58px) !important;
+  width: 100% !important;
+}
+
+.print-only { display: none; }
+@media print {
+  header, #viewer-section, .no-print, .tab-bar { display: none !important; }
+  body, main, aside {
+    display: block !important;
+    height: auto !important;
+    overflow: visible !important;
+    border: none !important;
+    width: 100% !important;
+  }
+  #tab-quote { display: block !important; }
+  .print-only { display: block !important; }
+}
